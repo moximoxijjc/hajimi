@@ -1,0 +1,173 @@
+{
+  "id": "1772712542596-hvhija2cc",
+  "title": "贾诚的复试简历",
+  "createdAt": "2026-03-05T12:09:02.596Z",
+  "updatedAt": "2026-03-05T12:09:02.596Z",
+  "templateId": "classic",
+  "basic": {
+    "name": "贾诚",
+    "title": "一志愿报考：南京信息工程大学 | 集成电路工程 (专硕)",
+    "email": "2203210205@stu.wit.edu.cn",
+    "phone": "189-4292-0966",
+    "location": "湖北省武汉市",
+    "birthDate": "",
+    "icons": {},
+    "employementStatus": "",
+    "photo": "",
+    "photoConfig": {
+      "width": 90,
+      "height": 120,
+      "aspectRatio": "1:1",
+      "borderRadius": "none",
+      "customBorderRadius": 0,
+      "visible": true
+    },
+    "fieldOrder": [
+      {
+        "id": "1772712542596-f5xdsx0wp",
+        "key": "name",
+        "label": "姓名",
+        "visible": true
+      },
+      {
+        "id": "1772712542596-lgrcvhsbg",
+        "key": "title",
+        "label": "职位",
+        "visible": true
+      },
+      {
+        "id": "1772712542596-jkfjdqpjx",
+        "key": "email",
+        "label": "邮箱",
+        "visible": true
+      },
+      {
+        "id": "1772712542596-hdasas3y7",
+        "key": "phone",
+        "label": "电话",
+        "visible": true
+      },
+      {
+        "id": "1772712542596-6n9c3us6q",
+        "key": "location",
+        "label": "地址",
+        "visible": true
+      }
+    ],
+    "customFields": [],
+    "githubKey": "",
+    "githubUseName": "",
+    "githubContributionsVisible": false,
+    "layout": "left"
+  },
+  "education": [
+    {
+      "id": "1772622430732-edu001",
+      "school": "武汉工程大学",
+      "major": "信息工程",
+      "degree": "本科",
+      "startDate": "2022-09",
+      "endDate": "2026-06",
+      "gpa": "",
+      "description": "",
+      "visible": true
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "1772622430732-proj003",
+      "name": "绿野智航——智能农业装备综合服务",
+      "role": "核心成员",
+      "date": "2023-08 - 2024-03",
+      "description": "【项目背景】聚焦现代农业数据化程度低、基础设施落后等痛点，依托土壤大数据提供数智专业装备及一体化服务。\n【核心工作】参与土壤采集小车的概念设计与技术方案制定，采用液压采集装置实现采样深度的稳定可控；集成红外摄像头、温湿度传感器、雷达等多类型传感设备，基于STM32控制器实现协调控制；设计基于深度学习的病虫害识别检测模型方案。\n【项目成果】项目已注册为法人实体（武汉数致未来信息科技有限公司）并落地运营。作为发明人参与申报发明专利1项、实用新型专利2项。",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "1772622430732-proj001",
+      "name": "CassavaSegNet 木薯病虫害检测模型研究",
+      "role": "第一作者/核心研究员",
+      "date": "2023-01 - 2023-06",
+      "description": "【项目背景】解决传统农业图像识别模型在木薯病虫害检测中存在的精度低、漏检率高等痛点问题。\n【核心工作】基于 YOLOv8-Seg 架构开发增强型深度学习模型，用于实时检测与诊断。采用解耦头分离分类和回归任务；引入轻量级卷积与注意力机制优化网络结构，大幅提升模型对病虫害细微特征的提取能力。\n【项目成果】模型检测精度与效率得到显著提升，相关科研论文已完成写作，本人作为第一作者正在向核心期刊投稿中。",
+      "visible": true,
+      "link": ""
+    },
+    {
+      "id": "1772622430732-proj002",
+      "name": "立刻创——AI智能驱动的文化创意定制社区",
+      "role": "核心成员",
+      "date": "2023-03 - 2023-10",
+      "description": "【项目背景】响应国家“文化自信”号召，基于新型 AI 技术打造的“AI+电商”文创定制新模式，降低大众参与定制的门槛与成本。\n【核心工作】负责搭建“AI+互联网+社区”的多平台联合矩阵（含微信小程序端等）。参与设计一站式定制服务流程，利用 AI 生成技术赋能文创产业，优化用户创作分享与社交体验，推动定制文创服务向数字化转型。\n【项目成果】打造了完善的商业闭环并撰写详实的商业计划书，项目在“挑战杯”、“国际大学生创新大赛”等多个顶级国青赛道中斩获金奖。",
+      "visible": true,
+      "link": ""
+    }
+  ],
+  "customData": {
+    "summary": [
+      {
+        "id": "1772712542596-rkdo3p2xh",
+        "title": "个人简介",
+        "subtitle": "",
+        "dateRange": "",
+        "description": "民族汉族，中共共青团员，籍贯湖北武汉。一志愿报考院校：南京信息工程大学（报考专业：集成电路工程，报考属性：专业学位研究生）。2024年考研初试总分342分（数学105、专业课99）。\n\n本科期间具备极强的科研创新及工程实践能力。主持及参与多项国家级、省级创新创业训练项目，斩获“三创赛”国家级特等奖、“挑战杯”金奖等十余项重磅赛事奖项。拥有丰富的知识产权积累，独立或合作申报发明专利1项、实用新型专利2项、软著3篇，并完成1篇计算机视觉深度学习领域的学术论文。具备扎实的专业基础与出色的学术科研潜力。",
+        "visible": true
+      }
+    ]
+  },
+  "skillContent": "<h3>考研初试成绩</h3><ul><li>总分：342分</li><li>数学：105分</li><li>专业课：99分</li><li>英语：80分</li><li>政治：58分</li></ul><h3>语言与证书</h3><ul><li>【语言能力】 大学英语四级 (CET-4)</li><li>【外语竞赛】 全国大学生翻译大赛 —— 省级三等奖</li></ul><h3>学科竞赛奖项 (精选)</h3><ul><li>【国家级特等奖 / 最佳创新奖】 全国大学生电子商务“三创赛”</li><li>【金奖 / 省级三等奖】 挑战杯大学生创业计划竞赛</li><li>【金奖 3项 / 银奖 2项】 中国国际大学生创新大赛</li><li>【省级一等奖】 全国大学生电子商务“三创赛”省级赛</li><li>【省级三等奖】 中国大学生计算机设计大赛</li><li>【荣誉称号】 获评“优秀共青团员”，具备丰富志愿服务经历</li></ul><h3>科研与知识产权</h3><ul><li>【学术论文】 第一作者完成 1 篇计算机视觉深度学习领域论文（投稿中）</li><li>【专利及软著】 申报发明专利 1 项，实用新型专利 2 项；发表软著 3 篇</li><li>【科研项目】 主持/参与国家级、省级创新创业训练项目各 1 项，校长基金 1 项</li></ul>",
+  "activeSection": "basic",
+  "draggingProjectId": null,
+  "menuSections": [
+    {
+      "id": "1772712542597-sz29pcecv",
+      "title": "基本信息",
+      "icon": "user",
+      "enabled": true,
+      "order": 0
+    },
+    {
+      "id": "1772712542597-bj6dqts1s",
+      "title": "教育背景",
+      "icon": "education",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "1772712542597-00wl1mdjl",
+      "title": "项目经历",
+      "icon": "project",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "1772712542597-6m8hqf6uw",
+      "title": "专业技能",
+      "icon": "skills",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "1772712542597-mucydkt6j",
+      "title": "个人简介",
+      "icon": "profile",
+      "enabled": true,
+      "order": 4
+    }
+  ],
+  "globalSettings": {
+    "themeColor": "#000000",
+    "fontFamily": "sans",
+    "baseFontSize": 14,
+    "pagePadding": 20,
+    "paragraphSpacing": 8,
+    "lineHeight": 1.6,
+    "sectionSpacing": 16,
+    "headerSize": 18,
+    "subheaderSize": 14,
+    "useIconMode": false,
+    "centerSubtitle": false,
+    "flexibleHeaderLayout": false,
+    "autoOnePage": false
+  }
+}
